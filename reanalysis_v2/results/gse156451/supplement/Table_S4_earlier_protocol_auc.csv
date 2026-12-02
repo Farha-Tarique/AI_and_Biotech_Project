@@ -1,0 +1,7 @@
+model,folds,n_genes,auc
+lasso_genes_logreg,sample_level,25,0.996141975308642
+lasso_genes_logreg,patient_grouped,25,0.9953703703703703
+core20_logreg,sample_level,20,0.9967206790123456
+core20_logreg,patient_grouped,20,0.9974922839506172
+core20_svm,sample_level,20,0.99633487654321
+core20_svm,patient_grouped,20,0.9986496913580248
