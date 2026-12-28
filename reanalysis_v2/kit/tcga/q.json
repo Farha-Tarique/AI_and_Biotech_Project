@@ -1,0 +1,8 @@
+{"filters":{"op":"and","content":[
+ {"op":"in","content":{"field":"cases.project.project_id","value":["TCGA-COAD","TCGA-READ"]}},
+ {"op":"in","content":{"field":"data_type","value":["Gene Expression Quantification"]}},
+ {"op":"in","content":{"field":"analysis.workflow_type","value":["STAR - Counts"]}},
+ {"op":"in","content":{"field":"access","value":["open"]}},
+ {"op":"in","content":{"field":"cases.samples.sample_type","value":["Primary Tumor","Solid Tissue Normal"]}}]},
+ "fields":"file_id,file_name,file_size,md5sum,cases.project.project_id,cases.submitter_id,cases.samples.submitter_id,cases.samples.sample_type,cases.samples.is_ffpe,cases.demographic.gender",
+ "format":"JSON","size":"2000"}

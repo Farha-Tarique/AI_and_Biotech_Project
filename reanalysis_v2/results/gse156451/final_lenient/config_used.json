@@ -1,0 +1,14 @@
+{
+  "repeats": 10,
+  "outer_k": 5,
+  "inner_k": 5,
+  "n_top": 2000,
+  "min_mean": 1.0,
+  "rfe_k": 20,
+  "svm_C": 0.1,
+  "n_boot_stab": 200,
+  "n_boot_ci": 2000,
+  "stab_threshold": 0.4,
+  "auc_threshold": 0.7,
+  "seed": 2027
+}

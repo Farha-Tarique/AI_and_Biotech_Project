@@ -1,0 +1,24 @@
+{
+ "deg_replication": {
+  "gse_degs": 4270,
+  "tested_in_tcga": 4182,
+  "same_direction": 4054,
+  "same_direction_padj_lt_0.05": 3859,
+  "same_direction_padj_lt_0.05_abs_lfc_ge_1": 2495,
+  "tcga_degs": 5151,
+  "genes_tested_both": 15474,
+  "spearman_lfc_all_tested": 0.7798707380229276
+ },
+ "reselection": {
+  "tcga_lasso": 4,
+  "tcga_svm_rfe": 20,
+  "tcga_consensus": 2,
+  "overlap_with_gse_panel": 0,
+  "overlap_genes": "",
+  "expected_by_chance": 0.002153534329870788,
+  "hypergeom_p": 1.0,
+  "spp1_selected": false,
+  "inhba_selected": false,
+  "tcga_consensus_genes": "CA7, CDH3"
+ }
+}
